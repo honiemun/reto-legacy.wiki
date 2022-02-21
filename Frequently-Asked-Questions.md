@@ -82,7 +82,7 @@ Yes! Enable Privacy Mode with `?privacy mode on` and none of the posts people vo
 You can do that, too! Opt into Permanent Storage Mode with `?privacy storage on` and your posts will stay un-deleted.
 
 ##### ♡ **I'm a server admin - can I opt out everyone out of the Global Post Leaderboards?**
-On a server you are a Curator of, disable server logging with `?privacy server off` and everything will remain a sneaky secret. (It might be worth evaluating if Global Leaderboards should be opt-in instead. Blame 2019 Erik for that one.)
+On a server you are a Curator of, disable server logging with `?privacy server off` and everything will remain a sneaky secret. (It might be worth evaluating if Global Leaderboards should be opt-in instead.)
 
 ##### ♡ **I want out. / I want a fresh new start. Can I delete EVERYTHING Reto knows about me?**
 Shame to see you go! Use `?privacy data delete` if you want to nuke your data. Note that if you use Reto again, it'll create new logs about you.
