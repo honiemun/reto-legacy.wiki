@@ -44,9 +44,6 @@ Not at the time. I'd like to have two Karma counters per user, one for the curre
 ##### ♡ **How do I change how plus, minus and 10 look?**
 Use `?emoji edit [emoji name]`, and upload an image alongside it!
 
-##### ♡ **I'm trying to use `?emoji edit`, but Reto doesn't respond!**
-This is a common bug at the moment. The image must be less than 512kb in size for Discord to allow it as an emoji. There'll be a notification for this in a future update!
-
 ##### ♡ **Can I change the names of plus, minus and 10?**
 There are no plans to change the names of the Reto emotes at present time.
 
@@ -57,7 +54,7 @@ Not currently. This is a commonly suggested feature, and it'd require some thoug
 Sure thing! Use `?notification reaction` to have Reto react with a :retoconfirm: instead of sending a message, or `?notification disabled` to not send anything altogether (not recommended).
 
 ##### ♡ **Can I change the text after a reaction?**
-Soon(TM)!
+Use `?notificationmessage` while on Message Mode (?notification message) to change what the prompts say! Use `?nm` to learn more about the syntax.
 
 ---
 
