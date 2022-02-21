@@ -84,11 +84,11 @@ You can do that, too! Opt into Permanent Storage Mode with `?privacy storage on`
 ##### ♡ **I'm a server admin - can I opt out everyone out of the Global Post Leaderboards?**
 On a server you are a Curator of, disable server logging with `?privacy server off` and everything will remain a sneaky secret. (It might be worth evaluating if Global Leaderboards should be opt-in instead.)
 
+##### ♡ **Can I export / see the data Reto has about me?**
+Use `?privacy data export` and you'll be DMed your personal data in neat .JSON files!
+
 ##### ♡ **I want out. / I want a fresh new start. Can I delete EVERYTHING Reto knows about me?**
 Shame to see you go! Use `?privacy data delete` if you want to nuke your data. Note that if you use Reto again, it'll create new logs about you.
-
-##### ♡ **Can I export / see the data Reto has about me?**
-Not... yet!
 
 ---
 
