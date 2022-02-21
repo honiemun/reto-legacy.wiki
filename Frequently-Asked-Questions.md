@@ -95,11 +95,11 @@ Shame to see you go! Use `?privacy data delete` if you want to nuke your data. N
 # Self-hosting
 
 ##### ♡ **How do you self-host Reto?**
-[Here's a handy guide to get you started!](https://github.com/despedite/reto/wiki/Self-hosting-Reto)
+[Here's a handy guide to get you started!](https://github.com/honiemun/reto-legacy/wiki/Self-hosting-Reto)
 *(Note: The guide doesn't include the new way of handling the config file introduced in v1.6a. Just run `python reto.py` and it'll ask you for your config settings there.)*
 
 ##### ♡ **I'm updating Reto from v1.5.2 *(or below)* and got a message asking me to "migrate databases". What gives?**
-Reto 1.6 and above uses encrypted .RETO files instead of plain .JSON to store its data. [Read more on how to migrate here.](https://github.com/despedite/reto/wiki/Migrating-databases)
+Reto 1.6 and above uses encrypted .RETO files instead of plain .JSON to store its data. [Read more on how to migrate here.](https://github.com/honiemun/reto-legacy/wiki/Migrating-databases)
 
 ##### ♡ **What is Reto currently hosted on? / In what can I run Reto?**
 Reto is ran off of a cheap Linux VPS host over at [Vultr](https://www.vultr.com/). Whenever Reto Alpha is online, it runs off of my own machine. If you want to self-host Reto seriously, you might want to consider a VPS - the cheapest plans start at around 3 bones a month.
@@ -115,7 +115,7 @@ Working on a hotfix.
 # Miscellaneous
 
 ##### ♡ **I can't use this feature!**
-Ask for help in the Reto Support Server! If you can replicate this error and are sure it needs to be fixed in an update, [write an Issue](https://github.com/despedite/reto/issues).
+Ask for help in the Reto Support Server! If you can replicate this error and are sure it needs to be fixed in an update, [write an Issue](https://github.com/honiemun/reto-legacy/issues).
 
 ##### ♡ **This bot is awesome! Anything I can do to help?**
 Sharing it with your friends, *Voting* for it in Discord bot aggregators and contributing with your own code snippets is of great help!
